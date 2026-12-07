@@ -4,7 +4,7 @@ go 1.26.3
 
 require (
 	github.com/cpuguy83/dockercfg v0.3.2
-	github.com/fsnotify/fsnotify v1.7.0
+	github.com/fsnotify/fsnotify v1.10.1
 	github.com/hashicorp/go-getter v1.8.10
 	gopkg.in/yaml.v3 v3.0.1
 	oras.land/oras-go/v2 v2.7.0
