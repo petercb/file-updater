@@ -25,11 +25,11 @@ repos:
       - id: go-mod-tidy
       - id: go-unit-tests
   - repo: https://github.com/golangci/golangci-lint
-    rev: v2.12.2
+    rev: v2.16.0
     hooks:
       - id: golangci-lint-full
   - repo: https://github.com/DavidAnson/markdownlint-cli2
-    rev: v0.22.1
+    rev: v0.24.2
     hooks:
       - id: markdownlint-cli2
   - repo: https://github.com/zahorniak/pre-commit-circleci.git
